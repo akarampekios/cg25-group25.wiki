@@ -5,6 +5,8 @@
 * How to pack resources
 * How to reset custom parameters
 * How to export the scene to GLB
+* How to add audio for development
+* How to cycle an animation
 
 ## Basic Scene requirements
 
@@ -64,3 +66,18 @@ Go to `File -> External Data -> Pack Resources`:
 Go to `File -> Export -> Glb`:
 
 <img width="600" height="auto" alt="export_settings" src="https://github.com/user-attachments/assets/96b012dc-fc83-462c-8541-2fc17274257e" />
+
+## How to add audio for development
+
+> The audio will not be bundled with GLB, but it will help to build animations and scene using the actual soundtrack.
+
+1. Switch to the "Video Squencer" mode
+2. Drag and drop the soundtrack, or replace the existing one
+
+## How to cycle an animation
+
+We may need to cycle an animation. For that:
+1. Select the object with animation
+2. Switch to the "Graph Editor" mode
+3. Pick the right channel with the needed property
+4. Click "RMK -> Add F-Curve Modifier -> Cycles"
